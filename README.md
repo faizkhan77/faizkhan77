@@ -1,84 +1,115 @@
-<a href="https://faizkhan.aqlity.com">
-  <img src="./hero.svg" width="100%" alt="Mohd Faiz Khan, AI/ML engineer: animated terminal running a multi-agent pipeline from plan to production" />
-</a>
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · faizkhan77</sub></p>
+<h1>Mohd Faiz Khan</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Full stack Developer | AI ML Engineer | Computer Vision | NLP | Agentic AI | Python | Data Analysis</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in India</sub></p>
+<p><a href="https://github.com/faizkhan77">GitHub</a> &nbsp;·&nbsp; <a href="https://mohdfaizkhan.vercel.app/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/108947608?u=d3bf3df2776dd28929fbafcce537e179c8dacbf9&amp;v=4" width="180" alt="Mohd Faiz Khan GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · Python · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>72 repositories · 9 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>1,437 contributions · 157 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Full stack Developer | AI ML Engineer | Computer Vision | NLP | Agentic AI | Python | Data Analysis</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>72</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>9</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>1,437</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>14</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <a href="https://faizkhan.aqlity.com"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/faiz-khan77"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://kaggle.com/faizkhan7"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" /></a>
-  <a href="https://www.leetcode.com/faizkhan7"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" /></a>
-  <a href="https://stackoverflow.com/users/26469630/mohd-faiz-khan?tab=profile"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=flat-square&logo=stackoverflow&logoColor=white" /></a>
-  <a href="https://www.hackerrank.com/faizkhan_net7"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black" /></a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=faizkhan77"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=faizkhan77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108947608%3Fu%3Dd3bf3df2776dd28929fbafcce537e179c8dacbf9%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=faizkhan77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108947608%3Fu%3Dd3bf3df2776dd28929fbafcce537e179c8dacbf9%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Mohd Faiz Khan GitHub proof metrics" />
+</picture></a>
 </p>
 
-<br>
+<h2>Selected work</h2>
 
-I'm an AI/ML engineer with a full-stack background, which mostly means I don't stop at the model. For the past 2+ years I've built multi-agent systems, LLM orchestration and RAG pipelines, MCP servers, and the backends and frontends that put them in front of real users.
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=faizkhan77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108947608%3Fu%3Dd3bf3df2776dd28929fbafcce537e179c8dacbf9%26v%3D4&repos=faizkhan77%2Fautomlify%2Cfaizkhan77%2FYOLOVision%2Cfaizkhan77%2FAlzheimInsight%2Cfaizkhan77%2Frealestateestimator&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=faizkhan77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108947608%3Fu%3Dd3bf3df2776dd28929fbafcce537e179c8dacbf9%26v%3D4&repos=faizkhan77%2Fautomlify%2Cfaizkhan77%2FYOLOVision%2Cfaizkhan77%2FAlzheimInsight%2Cfaizkhan77%2Frealestateestimator&v=recruiter-projects-1&mode=dark" width="100%" alt="Mohd Faiz Khan selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/faizkhan77/automlify">automlify</a></h3>
+<p>A selected public project.</p>
+<p><sub>Python · ⭐ 1 · 🍴 1</sub></p>
+<p><a href="https://github.com/faizkhan77/automlify">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-What I care about is the gap between "it works in a notebook" and "it works in production": making systems faster, cheaper, observable, and honest about what they don't know. The terminal above is roughly how I think about every system I build.
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/faizkhan77/YOLOVision">YOLOVision</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/faizkhan77/AlzheimInsight">AlzheimInsight</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/faizkhan77/realestateestimator">realestateestimator</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 1</sub></p></td>
+</tr>
+</table>
 
-<br>
-
-### Selected work
-
-<!-- Most of this lives in private repos, so no links. -->
-
-| Project | What it does | Built with |
-|:--|:--|:--|
-| **Multi-Agent Stock Market Orchestrator** | Specialist agents for fundamentals, technicals, sentiment, screening, and portfolios across Indian and global exchanges. Every answer is scored before it's shown, with a live web fallback when confidence is low. | LangGraph, FastAPI, Redis, RabbitMQ, Langfuse |
-| **Autonomous Code Security Agent** | A multi-tenant CLI agent that audits codebases for vulnerabilities, writes and reviews code, ships fixes, and opens and reviews pull requests on its own, end to end. | CLI, multi-agent, LLMs, GitHub API |
-| **Autonomous AI QA Agents** | Maps a product on its own, then tests it across web, API, and real Android devices. Keeps a memory of every bug and reopens regressions automatically. | Multi-agent, LLM triage, prompt caching |
-| **Autonomous Data Analyst Agent** | A team of parallel analyst agents, coordinated by an editor agent, that turns raw business data into a publication-ready, charted report in under a minute. | LangGraph, Groq |
-| **Deterministic-First Trading Assistant** | A Telegram bot where rule-based agents and a consensus engine make the call, the LLM only explains it, and a ledger grades its own past predictions. | Python, multi-agent, LLMs |
-| **Secure MCP Data Gateway** | Gives AI assistants like Claude governed, plain-English access to production databases, with OAuth 2.0 auth and live use as a Claude.ai connector. | MCP, OAuth 2.0, PostgreSQL |
-
-<br>
-
-### Toolkit
-
-**AI / ML**<br>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />&nbsp;
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square" />
-<img src="https://img.shields.io/badge/AutoGen-5C2D91?style=flat-square" />
-<img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square" />
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
-
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=python,ts,js,bash,cpp" />
-
-**Backend & Web**<br>
-<img src="https://skillicons.dev/icons?i=fastapi,django,flask,react,nextjs" />
-
-**Data**<br>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />&nbsp;
-<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" />
-<img src="https://img.shields.io/badge/Weaviate-00B48A?style=flat-square" />
-
-**Infra & MLOps**<br>
-<img src="https://skillicons.dev/icons?i=docker,githubactions,aws,gcp,terraform,kafka,rabbitmq,linux" />&nbsp;
-<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" />
-
-<br>
-
-### Activity
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub stats" />
-  <img src="./profile/top-langs.svg" height="165" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=faizkhan77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108947608%3Fu%3Dd3bf3df2776dd28929fbafcce537e179c8dacbf9%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=faizkhan77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108947608%3Fu%3Dd3bf3df2776dd28929fbafcce537e179c8dacbf9%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Mohd Faiz Khan technology stack" />
+</picture>
 </p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>92% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>5% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>Dockerfile</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=faizkhan77&theme=tokyonight&hide_border=true&background=00000000" alt="Contribution streak" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=faizkhan77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108947608%3Fu%3Dd3bf3df2776dd28929fbafcce537e179c8dacbf9%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=faizkhan77&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F108947608%3Fu%3Dd3bf3df2776dd28929fbafcce537e179c8dacbf9%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Mohd Faiz Khan contribution activity" />
+</picture>
 </p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/faizkhan77/faizkhan77/output/snake.svg" alt="Contribution snake" /></p>
+<hr />
 
-<br>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/faizkhan77">GitHub</a><br /><a href="https://mohdfaizkhan.vercel.app/">Website</a></td>
+</tr>
+</table>
 
-<p align="center">
-  <sub>Open to AI/ML engineering roles and interesting problems. The fastest way to reach me is <a href="https://linkedin.com/in/faiz-khan77">LinkedIn</a>.</sub>
-</p>
+<p align="center"><sub>Mohd Faiz Khan · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=faizkhan77">GitSkins</a></sub></p>
